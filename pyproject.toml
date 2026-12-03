@@ -1,0 +1,34 @@
+[project]
+name = "cyberbullying-detection"
+version = "2.0.0"
+description = "Fine-grained cyberbullying detection on tweets: TF-IDF baselines, random forest, CNN and BiLSTM, evaluated on a clean held-out test set."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Prabhu Rajendran" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+neural = ["tensorflow-cpu>=2.16; sys_platform == 'linux'", "tensorflow>=2.16; sys_platform != 'linux'"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.15"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cyberbullying"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+extend-exclude = ["notebooks/2024-dissertation"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

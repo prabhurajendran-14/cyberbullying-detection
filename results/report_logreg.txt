@@ -1,0 +1,12 @@
+                     precision    recall  f1-score   support
+
+                age      0.952     0.969     0.961      1180
+          ethnicity      0.969     0.984     0.977      1161
+             gender      0.890     0.863     0.877      1120
+  not_cyberbullying      0.650     0.632     0.641       919
+other_cyberbullying      0.671     0.685     0.678       859
+           religion      0.952     0.953     0.953      1192
+
+           accuracy                          0.864      6431
+          macro avg      0.847     0.848     0.848      6431
+       weighted avg      0.864     0.864     0.864      6431

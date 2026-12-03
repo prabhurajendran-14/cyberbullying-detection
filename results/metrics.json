@@ -1,0 +1,70 @@
+{
+  "data": {
+    "tweets_after_cleaning": 42872,
+    "train": 30010,
+    "val": 6431,
+    "test": 6431
+  },
+  "models": {
+    "logreg": {
+      "name": "TF-IDF + logistic regression",
+      "accuracy": 0.8644,
+      "macro_f1": 0.8475,
+      "macro_roc_auc": 0.9769,
+      "per_class_f1": {
+        "age": 0.9605,
+        "ethnicity": 0.9765,
+        "gender": 0.8767,
+        "not_cyberbullying": 0.6409,
+        "other_cyberbullying": 0.6778,
+        "religion": 0.9526
+      },
+      "train_seconds": 4.1
+    },
+    "rf": {
+      "name": "TF-IDF + random forest",
+      "accuracy": 0.8686,
+      "macro_f1": 0.853,
+      "macro_roc_auc": 0.9778,
+      "per_class_f1": {
+        "age": 0.9724,
+        "ethnicity": 0.982,
+        "gender": 0.8797,
+        "not_cyberbullying": 0.6364,
+        "other_cyberbullying": 0.6892,
+        "religion": 0.9581
+      },
+      "train_seconds": 23.1
+    },
+    "cnn": {
+      "name": "CNN",
+      "accuracy": 0.842,
+      "macro_f1": 0.8256,
+      "macro_roc_auc": 0.974,
+      "per_class_f1": {
+        "age": 0.9625,
+        "ethnicity": 0.9784,
+        "gender": 0.8662,
+        "not_cyberbullying": 0.6329,
+        "other_cyberbullying": 0.5633,
+        "religion": 0.9506
+      },
+      "train_seconds": 77.7
+    },
+    "bilstm": {
+      "name": "BiLSTM",
+      "accuracy": 0.8562,
+      "macro_f1": 0.8391,
+      "macro_roc_auc": 0.9752,
+      "per_class_f1": {
+        "age": 0.9688,
+        "ethnicity": 0.9696,
+        "gender": 0.8749,
+        "not_cyberbullying": 0.6197,
+        "other_cyberbullying": 0.6521,
+        "religion": 0.9493
+      },
+      "train_seconds": 336.6
+    }
+  }
+}
